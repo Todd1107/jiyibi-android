@@ -1,0 +1,763 @@
+[
+  {
+    "name": "Miuix · Miuix Icons",
+    "source": "https://github.com/compose-miuix-ui/miuix",
+    "license": "Apache-2.0",
+    "modules": [
+      "top.yukonga.miuix.kmp:miuix-android:0.8.8",
+      "top.yukonga.miuix.kmp:miuix-icons-android:0.8.8"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "MaterialKolor",
+    "source": "https://github.com/jordond/MaterialKolor",
+    "license": "MIT",
+    "modules": [
+      "com.materialkolor:material-color-utilities-android:4.1.1"
+    ],
+    "files": [
+      "Kolor.txt"
+    ]
+  },
+  {
+    "name": "Shapes",
+    "source": "https://github.com/Kyant0/Shapes",
+    "license": "Apache-2.0",
+    "modules": [
+      "io.github.kyant0:shapes-android:1.2.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "source": "https://github.com/JetBrains/kotlin",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.20",
+      "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20",
+      "org.jetbrains.kotlin:kotlin-stdlib:2.4.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Kotlin Coroutines",
+    "source": "https://github.com/Kotlin/kotlinx.coroutines",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+      "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Kotlin Serialization",
+    "source": "https://github.com/Kotlin/kotlinx.serialization",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "PaddleOCR",
+    "source": "https://github.com/PaddlePaddle/PaddleOCR",
+    "license": "Apache-2.0",
+    "modules": [
+      "PP-OCRv4 · Mobile v2.0"
+    ],
+    "files": [
+      "THIRD_PARTY_NOTICES.md",
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Realtime OCR Android",
+    "source": "https://github.com/benyshen/realtime-ocr-android",
+    "license": "Apache-2.0",
+    "modules": [
+      "9c6076b98c18d043b79dfa43859137201ab69e54"
+    ],
+    "files": [
+      "THIRD_PARTY_NOTICES.md",
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "ONNX Runtime",
+    "source": "https://github.com/microsoft/onnxruntime",
+    "license": "MIT · Third Party Notices",
+    "modules": [
+      "com.microsoft.onnxruntime:onnxruntime-android:1.31.0"
+    ],
+    "files": [
+      "ORT.txt",
+      "ORTNotices.txt"
+    ]
+  },
+  {
+    "name": "OpenCV",
+    "source": "https://github.com/opencv/opencv",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.opencv:opencv:4.12.0"
+    ],
+    "files": [
+      "opencvNotice.txt",
+      "OpenCV.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · activity",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/activity",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.activity:activity-compose:1.12.4",
+      "androidx.activity:activity-ktx:1.12.4",
+      "androidx.activity:activity:1.12.4"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · annotation",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/annotation",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.annotation:annotation-experimental:1.4.1",
+      "androidx.annotation:annotation-jvm:1.9.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · arch.core",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/arch/core",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.arch.core:core-common:2.2.0",
+      "androidx.arch.core:core-runtime:2.2.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · autofill",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/autofill",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.autofill:autofill:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · collection",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/collection",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.collection:collection-jvm:1.5.0",
+      "androidx.collection:collection-ktx:1.5.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.animation",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/animation",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.animation:animation-android:1.10.5",
+      "androidx.compose.animation:animation-core-android:1.10.5"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.foundation",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/foundation",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.foundation:foundation-android:1.10.5",
+      "androidx.compose.foundation:foundation-layout-android:1.10.5"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.material",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/material",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.material:material-icons-core-android:1.7.8",
+      "androidx.compose.material:material-icons-extended-android:1.7.8"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.material3",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/material3",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.material3:material3-window-size-class-android:1.4.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.runtime",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/runtime",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.runtime:runtime-android:1.10.5",
+      "androidx.compose.runtime:runtime-annotation-android:1.10.5",
+      "androidx.compose.runtime:runtime-retain-android:1.10.5",
+      "androidx.compose.runtime:runtime-saveable-android:1.10.5"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · compose.ui",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/compose/ui",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.compose.ui:ui-android:1.10.5",
+      "androidx.compose.ui:ui-geometry-android:1.10.5",
+      "androidx.compose.ui:ui-graphics-android:1.10.5",
+      "androidx.compose.ui:ui-text-android:1.10.5",
+      "androidx.compose.ui:ui-unit-android:1.10.5",
+      "androidx.compose.ui:ui-util-android:1.10.5"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · concurrent",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/concurrent",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.concurrent:concurrent-futures:1.1.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · core",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/core",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.core:core-ktx:1.16.0",
+      "androidx.core:core-viewtree:1.0.0",
+      "androidx.core:core:1.16.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · customview",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/customview",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.customview:customview-poolingcontainer:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · documentfile",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/documentfile",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.documentfile:documentfile:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · dynamicanimation",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/dynamicanimation",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.dynamicanimation:dynamicanimation:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · emoji2",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/emoji2",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.emoji2:emoji2:1.4.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · exifinterface",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/exifinterface",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.exifinterface:exifinterface:1.4.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · graphics",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/graphics",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.graphics:graphics-path:1.0.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · interpolator",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/interpolator",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.interpolator:interpolator:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · legacy",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/legacy",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.legacy:legacy-support-core-utils:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · lifecycle",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/lifecycle",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.lifecycle:lifecycle-common-jvm:2.10.0",
+      "androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0",
+      "androidx.lifecycle:lifecycle-livedata-core:2.10.0",
+      "androidx.lifecycle:lifecycle-livedata:2.10.0",
+      "androidx.lifecycle:lifecycle-process:2.10.0",
+      "androidx.lifecycle:lifecycle-runtime-android:2.10.0",
+      "androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0",
+      "androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0",
+      "androidx.lifecycle:lifecycle-viewmodel-android:2.10.0",
+      "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0",
+      "androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0",
+      "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0",
+      "androidx.lifecycle:lifecycle-viewmodel:2.10.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · loader",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/loader",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.loader:loader:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · localbroadcastmanager",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/localbroadcastmanager",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.localbroadcastmanager:localbroadcastmanager:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · navigationevent",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/navigationevent",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.navigationevent:navigationevent-android:1.0.2",
+      "androidx.navigationevent:navigationevent-compose-android:1.0.2"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · print",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/print",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.print:print:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · profileinstaller",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/profileinstaller",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.profileinstaller:profileinstaller:1.4.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · savedstate",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/savedstate",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.savedstate:savedstate-android:1.4.0",
+      "androidx.savedstate:savedstate-compose-android:1.4.0",
+      "androidx.savedstate:savedstate-ktx:1.4.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · startup",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/startup",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.startup:startup-runtime:1.1.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · tracing",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/tracing",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.tracing:tracing:1.2.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · transition",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/transition",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.transition:transition:1.6.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · versionedparcelable",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/versionedparcelable",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.versionedparcelable:versionedparcelable:1.1.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "AndroidX · window",
+    "source": "https://github.com/androidx/androidx/tree/androidx-main/window",
+    "license": "Apache-2.0",
+    "modules": [
+      "androidx.window:window-core-android:1.5.0",
+      "androidx.window:window:1.5.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Desugar JDK Libraries",
+    "source": "https://github.com/google/desugar_jdk_libs",
+    "license": "GPL-2.0 with Classpath Exception",
+    "modules": [
+      "com.android.tools:desugar_jdk_libs:2.1.5"
+    ],
+    "files": [
+      "JDK.txt",
+      "JdkAdditional.txt"
+    ]
+  },
+  {
+    "name": "R8 · Desugar Configuration",
+    "source": "https://r8.googlesource.com/r8",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "com.android.tools:desugar_jdk_libs_configuration:2.1.5"
+    ],
+    "files": [
+      "R8.txt"
+    ]
+  },
+  {
+    "name": "Guava · ListenableFuture",
+    "source": "https://github.com/google/guava",
+    "license": "Apache-2.0",
+    "modules": [
+      "com.google.guava:listenablefuture:1.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "Poko",
+    "source": "https://github.com/drewhamilton/Poko",
+    "license": "Apache-2.0",
+    "modules": [
+      "dev.drewhamilton.poko:poko-annotations-jvm:0.21.1"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "JetBrains Annotations",
+    "source": "https://github.com/JetBrains/java-annotations",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.jetbrains:annotations:23.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "JSpecify",
+    "source": "https://github.com/jspecify/jspecify",
+    "license": "Apache-2.0",
+    "modules": [
+      "org.jspecify:jspecify:1.0.0"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  },
+  {
+    "name": "LLVM · libc++",
+    "source": "https://github.com/llvm/llvm-project",
+    "license": "Apache-2.0 with LLVM Exceptions",
+    "modules": [
+      "Android NDK r27c"
+    ],
+    "files": [
+      "LLVM.txt"
+    ]
+  },
+  {
+    "name": "Protobuf",
+    "source": "https://github.com/protocolbuffers/protobuf",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · Protobuf"
+    ],
+    "files": [
+      "Proto.txt"
+    ]
+  },
+  {
+    "name": "libjpeg-turbo",
+    "source": "https://github.com/libjpeg-turbo/libjpeg-turbo",
+    "license": "IJG · BSD · zlib",
+    "modules": [
+      "OpenCV 4.12.0 · libjpeg-turbo",
+      "This software is based in part on the work of the Independent JPEG Group."
+    ],
+    "files": [
+      "jpeg.txt",
+      "jpegBSD.txt",
+      "jpegIJG.txt"
+    ]
+  },
+  {
+    "name": "libwebp",
+    "source": "https://chromium.googlesource.com/webm/libwebp",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · libwebp"
+    ],
+    "files": [
+      "webp.txt"
+    ]
+  },
+  {
+    "name": "libpng",
+    "source": "https://github.com/pnggroup/libpng",
+    "license": "PNG",
+    "modules": [
+      "OpenCV 4.12.0 · libpng"
+    ],
+    "files": [
+      "png.txt"
+    ]
+  },
+  {
+    "name": "libtiff",
+    "source": "https://gitlab.com/libtiff/libtiff",
+    "license": "LibTIFF",
+    "modules": [
+      "OpenCV 4.12.0 · libtiff"
+    ],
+    "files": [
+      "tiff.txt"
+    ]
+  },
+  {
+    "name": "OpenJPEG",
+    "source": "https://github.com/uclouvain/openjpeg",
+    "license": "BSD-2-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · OpenJPEG"
+    ],
+    "files": [
+      "jp.txt"
+    ]
+  },
+  {
+    "name": "OpenEXR",
+    "source": "https://github.com/AcademySoftwareFoundation/openexr",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · OpenEXR"
+    ],
+    "files": [
+      "exr.txt"
+    ]
+  },
+  {
+    "name": "zlib",
+    "source": "https://github.com/madler/zlib",
+    "license": "Zlib",
+    "modules": [
+      "OpenCV 4.12.0 · zlib"
+    ],
+    "files": [
+      "zlib.txt"
+    ]
+  },
+  {
+    "name": "CPU Features",
+    "source": "https://github.com/google/cpu_features",
+    "license": "Apache-2.0",
+    "modules": [
+      "OpenCV 4.12.0 · CPU Features"
+    ],
+    "files": [
+      "cpu.txt"
+    ]
+  },
+  {
+    "name": "ADE",
+    "source": "https://github.com/opencv/ade",
+    "license": "Apache-2.0",
+    "modules": [
+      "OpenCV 4.12.0 · ADE"
+    ],
+    "files": [
+      "ade.txt"
+    ]
+  },
+  {
+    "name": "oneTBB",
+    "source": "https://github.com/uxlfoundation/oneTBB",
+    "license": "Apache-2.0",
+    "modules": [
+      "OpenCV 4.12.0 · oneTBB"
+    ],
+    "files": [
+      "TBB.txt"
+    ]
+  },
+  {
+    "name": "FlatBuffers",
+    "source": "https://github.com/google/flatbuffers",
+    "license": "Apache-2.0",
+    "modules": [
+      "OpenCV 4.12.0 · FlatBuffers"
+    ],
+    "files": [
+      "flat.txt"
+    ]
+  },
+  {
+    "name": "ITT Notify",
+    "source": "https://github.com/intel/ittapi",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · ITT Notify"
+    ],
+    "files": [
+      "itt2.txt"
+    ]
+  },
+  {
+    "name": "Carotene",
+    "source": "https://github.com/opencv/opencv/tree/4.12.0/hal/carotene",
+    "license": "BSD-3-Clause",
+    "modules": [
+      "OpenCV 4.12.0 · Carotene"
+    ],
+    "files": [
+      "tegra.txt"
+    ]
+  },
+  {
+    "name": "KleidiCV",
+    "source": "https://gitlab.arm.com/kleidi/kleidicv",
+    "license": "Apache-2.0",
+    "modules": [
+      "0.5.0 · Arm Limited"
+    ],
+    "files": [
+      "Apache-2.0.txt"
+    ]
+  }
+]
